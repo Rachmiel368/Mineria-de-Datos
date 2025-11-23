@@ -1,0 +1,8 @@
+,kills,kills,kills,deaths,deaths,assists,assists,goldEarned,goldEarned
+,count,mean,median,mean,median,mean,median,mean,median
+lane,,,,,,,,,
+BOTTOM,61,5.51,6.0,4.38,4.0,8.97,9.0,11931.25,11398.0
+JUNGLE,48,6.56,6.0,5.02,5.0,7.81,8.0,12605.44,13131.5
+MIDDLE,3331,6.21,6.0,4.55,4.0,7.35,7.0,12732.25,12647.0
+NONE,545,4.62,5.0,3.39,4.0,1.74,1.0,9985.01,9992.0
+TOP,1004,5.94,6.0,4.61,4.0,6.66,6.0,12617.05,12653.0
